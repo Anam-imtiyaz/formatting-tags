@@ -1,0 +1,108 @@
+<html>
+    <head>
+        <title>CALCULATOR</title>
+        <link rel="shortcut icon" href="https://cdn.jim-nielsen.com/ios/512/calculator-2017-10-10.png?rf=1024
+        " type="image/x-icon">
+    <style>
+        *{
+            margin:0 ;
+            padding: 0; 
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; }
+        .container{
+              background-color: grey;
+              height:100vh ;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+        }
+
+        .calc{
+                width: 200px;
+                height: fit-content;
+                background-color: rgb(33, 32, 32);
+                padding: 20px;
+                border: 3px solid #16202a ;
+                border-radius: 15px;
+
+
+            }
+            input{
+                width: 100%;
+                background-color: #ffffff;
+                padding: 20px;
+                border: 3px solid #ffffff;
+                border-radius:  10px 10px 2px 2px;
+                outline:3px solid grey ;
+            }
+            .btns{
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 7px;
+                margin-top: 20px;
+            }
+            button{
+                border-radius: 10px;
+                padding: 5px;
+                border: 3px solid grey;
+                background-color: #2e3d51;
+                color: white;
+                font-weight: 900;
+                box-shadow: 7px 1px 10px rgb(60, 59, 59) , inset 2px 2px 10px rgb(74, 70, 70);
+                cursor: pointer;
+            }
+            button:active{
+                /* zoom in effect  */
+                transform: scale(0.9);
+                box-shadow:  inset 2px 2px 10px #232239;}
+            .plus{
+                background-color: #2ecb70;
+                 grid-row-start: 2 span;
+                grid-row-end: 1 span;
+               
+            }
+            .OFF{
+                background-color: rgb(109, 26, 26);
+            }
+        
+    </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="calc">
+                <input type="text">
+                <div class="btns">
+                    
+                    <button>ON</button>
+                    <button>M+</button>
+                    <button>MC</button>
+                    <button>MR</button>
+                    <button class="OFF">OFF</button>
+                    <button>7</button>
+                    <button>8</button>
+                    <button>9</button>
+                    <button>%</button>
+                    <button>CE</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button>&times;</button>
+                    <button>/</button>
+                    <button>1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button class="plus">+</button>
+                    <button>-</button>
+                    <button>0</button>
+                    <button>00</button>
+                    <button>.</button>
+                    <button>=</button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+    </body>
+</html>
